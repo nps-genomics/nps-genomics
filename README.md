@@ -16,7 +16,7 @@
 
 **Ph.D. Candidate — Plant Genetics & Bioinformatics**
 Department of Horticultural Sciences, Texas A&M University, College Station, TX
-Advisors: **Dr. Amit Dhingra** (TAMU) · **Dr. Venugopal Mendu** (TAMU–Kingsville)
+Advisors: **Dr. Venugopal Mendu** (TAMU–Kingsville)
 
 - **Affiliations:** TAMU · TAMU–Kingsville Citrus Center · USDA-ARS · CIMMYT Academy
 - **Research focus**
